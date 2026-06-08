@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (Sensitive Data)
+.env
+
+# Build Output
+dist/
+build/
+
+# Uploaded Files
+uploads/
